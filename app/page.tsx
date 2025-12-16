@@ -110,7 +110,7 @@ export default function Home() {
               <h2 className="text-3xl md:text-4xl font-bold">Flash Sale</h2>
               <Zap className="w-8 h-8 text-yellow-400" />
             </div>
-            <p className="text-xl mb-8">Limited time offers - Don't miss out!</p>
+            <p className="text-xl mb-8">Limited time offers - Dont miss out!</p>
             
             {/* Countdown Timer */}
             <div className="flex items-center justify-center space-x-4 mb-8">
@@ -267,9 +267,9 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               What Our Customers Say
             </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Don't just take our word for it - hear from our satisfied customers
-            </p>
+           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+  Don&apos;t just take our word for it - hear from our satisfied customers
+</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -281,7 +281,7 @@ export default function Home() {
                   ))}
                 </div>
                 <p className="text-gray-700 mb-6 italic">
-                  "{testimonial.comment}"
+                {testimonial.comment}
                 </p>
                 <div className="flex items-center space-x-4">
                   <div className="relative w-12 h-12 rounded-full overflow-hidden">
@@ -311,7 +311,7 @@ export default function Home() {
               Trusted by Leading Brands
             </h2>
             <p className="text-gray-600">
-              We partner with the world's most recognized brands
+              We partner with the worlds most recognized brands
             </p>
           </div>
 
